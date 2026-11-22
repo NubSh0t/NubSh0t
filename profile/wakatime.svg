@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="160.28549999999998"
+            width="161.16899999999998"
             height="8"
             fill="#858585"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="160.28549999999998"
+            x="161.16899999999998"
             y="0"
-            width="149.03249999999997"
+            width="148.614"
             height="8"
             fill="#3572A5"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="309.318"
+            x="309.783"
             y="0"
-            width="82.119"
+            width="81.84"
             height="8"
             fill="#f1e05a"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="391.437"
+            x="391.62300000000005"
             y="0"
-            width="47.47650000000001"
+            width="47.336999999999996"
             height="8"
             fill="#7355dd"
           />
@@ -176,9 +176,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="438.9135"
+            x="438.96000000000004"
             y="0"
-            width="21.576"
+            width="21.5295"
             height="8"
             fill="#00B4AB"
           />
@@ -188,7 +188,7 @@
             data-testid="lang-progress"
             x="460.4895"
             y="0"
-            width="4.4639999999999995"
+            width="4.4175"
             height="8"
             fill="#F05138"
           />
@@ -197,7 +197,7 @@
     <g transform="translate(25, 25)">
       <circle cx="5" cy="6" r="5" fill="#858585" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        Other - 159 hrs 53 mins
+        Other - 161 hrs 15 mins
       </text>
     </g>
   
